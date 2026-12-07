@@ -81,6 +81,20 @@ kxbuild run WaterDiary.xcodeproj --json
 
 本地数据继续使用 `waterDiary.archive.v1`，文件拆分不改变数据格式或已有记录。喝水提醒的设置使用独立的键，不改变饮水归档的格式。数据模型与存储保持独立于页面，展示组件通过数据和操作回调接入首页。
 
+## 视频教程
+
+这个项目配有 B 站视频系列「WaterDiary 实战」（5 集），一步一步用 KXBuild 从新建项目做到完成。
+
+仓库里是最终版本。跟着视频做的时候，可以按下表找到每一集新建或改动的文件：
+
+| 集 | 内容 | 新建 | 改动 |
+| --- | --- | --- | --- |
+| 01 | 新建项目、真机运行、首页与本地保存 | `Models/WaterModels.swift`、`Stores/WaterStore.swift`、`Theme/WaterStyle.swift`、`Views/Components/` 下三个组件、`Views/Home/WaterHomeView.swift`、`Views/Profile/WaterProfileView.swift`（先放占位） | `ContentView.swift` 换成首页 / 我的两个标签页，`WaterDiaryApp.swift` 设中文日期；工程设置把显示名改成“饮水日记” |
+| 02 | 记录编辑与饮水设置 | `Views/Editors/WaterEntryEditor.swift`、`Views/Editors/WaterSettingEditor.swift` | `WaterHomeView` 接上新增、编辑和目标弹窗；`WaterProfileView` 换成完整版 |
+| 03 | 饮水历史、目标快照、跨天刷新、39 项数据测试 | `Views/History/WaterDayDetailView.swift`、`Views/History/WaterHistoryView.swift`、`Tests/` | `WaterProfileView` 加“我的记录” |
+| 04 | 喝水提醒（本地通知） | `Services/WaterReminders.swift`、`Services/WaterServices.swift`、`Views/Profile/WaterReminderSettingsView.swift` | `WaterStore` 的 `canSave` 改成 `private(set)`；`WaterProfileView` 加提醒入口；`ContentView` 接上提醒服务 |
+| 05 | 换图标、Release 运行、系列回顾 | — | `Assets.xcassets` 的 `AppIcon` 换成水滴图标 |
+
 ## 验证
 
 不构建 App；Swift 类型检查和 39 项数据逻辑测试的运行方式见 [Tests/README.md](Tests/README.md)。
