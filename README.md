@@ -1,4 +1,4 @@
-# WaterDiary
+# WaterDiary 饮水日记
 
 原生 SwiftUI 饮水日记，最低支持 iOS 15。
 
@@ -83,7 +83,11 @@ kxbuild run WaterDiary.xcodeproj --json
 
 ## 视频教程
 
-这个项目配有 B 站视频系列「WaterDiary 实战」（5 集），一步一步用 KXBuild 从新建项目做到完成。
+这个项目配有视频系列「WaterDiary 实战」（5 集），一步一步用 KXBuild 从新建项目做到完成。第 1 集：
+
+- B 站：<https://www.bilibili.com/video/BV1WVs461EPL>
+- 抖音：<https://www.douyin.com/video/7717198543202635048>
+- YouTube（英文配音）：<https://youtu.be/n-LbU0gMWWc>
 
 仓库里是最终版本。跟着视频做的时候，可以按下表找到每一集新建或改动的文件：
 
@@ -98,3 +102,7 @@ kxbuild run WaterDiary.xcodeproj --json
 ## 验证
 
 不构建 App；Swift 类型检查和 39 项数据逻辑测试的运行方式见 [Tests/README.md](Tests/README.md)。
+
+## 许可证
+
+[MIT](LICENSE)
